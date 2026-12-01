@@ -8,6 +8,10 @@ author_profile: true
 
 *Authors are in alphabetical order.*
 
+<b>14. Improved Almost-Periodicity Bounds and the Bogolyubov--Ruzsa Lemma</b><br>
+Yumou Fei<br>
+[arxiv](https://arxiv.org/abs/2611.38354)
+
 <b>13. On the Hardness of 4-to-1 Games with Perfect Completeness</b><br>
 Yumou Fei, Dor Minzer, Shuo Wang<br>
 [arxiv](https://arxiv.org/abs/2610.12378) &nbsp;&nbsp;&nbsp;&nbsp; [Quanta](https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/)
@@ -15,6 +19,7 @@ Yumou Fei, Dor Minzer, Shuo Wang<br>
 <b>12. Testing Bipartiteness in Logarithmic Rounds</b><br>
 Yumou Fei, Ronitt Rubinfeld<br>
 To appear in <i> ACM-SIAM Symposium on Discrete Algorithms (SODA), 2027</i>.<br>
+<span style="color: forestgreen;">Co-winner of the best paper award at SODA 2027.<br>
 [arxiv](https://arxiv.org/abs/2606.13583)
 
 <b>11. Near-Optimal Space Lower Bounds for Streaming CSPs</b><br>
